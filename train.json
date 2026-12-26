@@ -1,0 +1,36 @@
+{
+  "before": [
+    {
+      "id": "keep-friday",
+      "owner": "Alex",
+      "evidence": [
+        "original-ticket"
+      ],
+      "permissions": []
+    },
+    {
+      "id": "thursday",
+      "owner": "Alex",
+      "evidence": [
+        "itinerary",
+        "waitlist"
+      ],
+      "permissions": [
+        "read"
+      ]
+    }
+  ],
+  "after": [
+    {
+      "id": "thursday",
+      "owner": "Sam",
+      "evidence": [
+        "itinerary"
+      ],
+      "permissions": [
+        "read",
+        "cancel"
+      ]
+    }
+  ]
+}
